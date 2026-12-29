@@ -35,6 +35,10 @@ is not enabled in php.ini: `php -d extension=pdo_sqlite vendor/bin/phpunit`
 
 `design/refined/` holds the approved design as static pages.
 
+`old-site/` keeps the previous static website. Nothing in the Laravel site uses it. GitHub Pages still
+shows it, through the forwarding `index.html` in the root. Once the new site is live, turn Pages off
+in the repository settings and delete both.
+
 ## Go live
 
 1. Point the domain at `public/`, with HTTPS on, and have the host redirect HTTP to HTTPS.
