@@ -1,0 +1,3 @@
+@props(['visit', 'to'])
+{{-- The "from" fields let the server notice when a colleague has already dealt with this patient, or agreed another day. --}}
+<form class="move-visit" method="post" action="{{ route('admin.requests.status', $visit) }}" data-send>@csrf @method('PATCH')<input type="hidden" name="status" value="{{ $to->value }}"><input type="hidden" name="from" value="{{ $visit->status->value }}"><input type="hidden" name="from_date" value="{{ $visit->visit_date?->toDateString() }}"><input type="hidden" name="from_slot" value="{{ $visit->time_slot?->value }}"><button {{ $attributes }}>{{ $slot }}</button></form>

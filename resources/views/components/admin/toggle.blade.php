@@ -1,0 +1,2 @@
+@props(['action', 'on', 'name', 'words', 'locked' => false])
+<form class="toggle" method="post" action="{{ $action }}" data-send data-instant>@csrf @method('PATCH')<label class="switch"><input type="checkbox" role="switch" name="on" value="1" aria-label="{{ $name }}" data-key="{{ $action }}" @checked($on) @disabled($locked)><span></span><em>{{ $words[$on ? 0 : 1] }}</em></label><noscript><button class="btn btn-quiet">Save</button></noscript></form>

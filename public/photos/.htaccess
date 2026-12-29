@@ -1,0 +1,7 @@
+# Only photos are served from here, and nothing here is ever run.
+Options -Indexes -ExecCGI
+SetHandler default-handler
+Require all denied
+<FilesMatch "\.(?i:jpe?g|png|webp)$">
+    Require all granted
+</FilesMatch>
